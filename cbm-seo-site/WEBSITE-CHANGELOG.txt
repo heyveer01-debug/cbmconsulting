@@ -1,0 +1,36 @@
+CBM CONSULTING WEBSITE — IMPROVEMENT SUMMARY
+
+Visual / UX
+- Reworked typography, color palette, spacing, card treatments, buttons, responsive breakpoints and page hierarchy.
+- Added sticky responsive navigation with mobile menu control and back-to-top link.
+- Added locally stored generated team / analytics hero image and contextual photography to service and industry pages.
+- Added favicon, Open Graph image and social sharing metadata.
+
+Content / SEO
+- Preserved 24 indexable page routes and refreshed the responsive page presentation.
+- Retained page-specific title, meta description, canonical URL and JSON-LD structured data.
+- Kept robots.txt and sitemap.xml (24 URLs).
+- Improved internal service navigation and added contextual links to official Google, Meta, web.dev and SEOna Labs resources.
+- Added educational resource blocks to service pages.
+
+Videos
+- Added official Google Ads channel playlist to Google Ads and relevant learning sections.
+- Added official Meta for Business channel playlist to Meta Ads and relevant learning sections.
+- Added Google Search Central playlist to SEO learning sections.
+- Videos are third-party official educational resources, not CBM-produced work or proof of campaigns.
+
+Enquiry experience
+- Contact and quote pages now validate inputs in the browser and generate a project brief that can be copied or downloaded.
+- The form does not transmit data; connect a verified inbox and secure form endpoint before calling it a live lead form.
+
+Backlinks
+- Contextual outbound links point to authoritative platform resources and the assignment-required SEOna Labs reference.
+- These are outbound references. Inbound backlinks must be earned from independent sites; no artificial or purchased backlinks have been created.
+
+Launch checks still required
+- Verify domain and canonical URLs.
+- Verify GA4 property ID.
+- Add approved business contact details and a secure form endpoint.
+- Confirm imagery and all company claims with the business owner.
+- Deploy to the actual hosting account and test all routes, video embeds and forms on the live domain.
+- Submit sitemap in Search Console after domain verification.
